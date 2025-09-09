@@ -1,0 +1,232 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "Practice Software Testing - Toolshop" [ref=e6]:
+        - /url: /
+        - img [ref=e7]
+      - generic [ref=e25]:
+        - menubar "Main menu" [ref=e26]:
+          - menuitem "Home" [ref=e27]:
+            - link "Home" [ref=e28]:
+              - /url: /
+          - menuitem "Categories" [ref=e29]:
+            - button "Categories" [ref=e30] [cursor=pointer]
+          - menuitem "Contact" [ref=e31]:
+            - link "Contact" [ref=e32]:
+              - /url: /contact
+          - menuitem "Sign in" [ref=e33]:
+            - link "Sign in" [ref=e34]:
+              - /url: /auth/login
+        - button [ref=e36] [cursor=pointer]:
+          - img [ref=e38] [cursor=pointer]
+          - text: EN
+  - generic [ref=e41]:
+    - generic [ref=e42]:
+      - paragraph [ref=e43]:
+        - img "Banner"
+      - separator [ref=e44]
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - heading "Sort" [level=4] [ref=e47]:
+          - img [ref=e49]
+          - text: Sort
+        - separator [ref=e51]
+        - combobox "sort" [ref=e54]:
+          - option [selected]
+          - option "Name (A - Z)"
+          - option "Name (Z - A)"
+          - option "Price (High - Low)"
+          - option "Price (Low - High)"
+        - heading "Price Range" [level=4] [ref=e55]:
+          - img [ref=e57]
+          - text: Price Range
+        - separator [ref=e59]
+        - generic "ngx-slider" [ref=e61]:
+          - slider "ngx-slider" [ref=e66] [cursor=pointer]
+          - slider "ngx-slider-max" [ref=e67] [cursor=pointer]
+          - generic [ref=e68]: "0"
+          - generic [ref=e69]: "200"
+          - generic [ref=e70]: "1"
+          - generic [ref=e71]: "100"
+        - heading "Search" [level=4] [ref=e73]:
+          - img [ref=e75]
+          - text: Search
+        - separator [ref=e77]
+        - generic [ref=e79]:
+          - generic [ref=e80]: Search
+          - textbox "Search" [ref=e81]
+          - button "X" [ref=e82] [cursor=pointer]
+          - button "Search" [ref=e83] [cursor=pointer]
+        - heading "Filters" [level=4] [ref=e84]:
+          - img [ref=e86]
+          - text: Filters
+        - separator [ref=e88]
+        - heading "By category:" [level=4] [ref=e89]
+        - group "Categories" [ref=e90]:
+          - generic [ref=e91]: Categories
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - checkbox "Hand Tools" [ref=e94]
+              - text: Hand Tools
+            - list [ref=e95]:
+              - group "Categories" [ref=e96]:
+                - generic [ref=e97]: Categories
+                - generic [ref=e99]:
+                  - checkbox "Hammer" [ref=e100]
+                  - text: Hammer
+                - generic [ref=e102]:
+                  - checkbox "Hand Saw" [ref=e103]
+                  - text: Hand Saw
+                - generic [ref=e105]:
+                  - checkbox "Wrench" [ref=e106]
+                  - text: Wrench
+                - generic [ref=e108]:
+                  - checkbox "Screwdriver" [ref=e109]
+                  - text: Screwdriver
+                - generic [ref=e111]:
+                  - checkbox "Pliers" [ref=e112]
+                  - text: Pliers
+                - generic [ref=e114]:
+                  - checkbox "Chisels" [ref=e115]
+                  - text: Chisels
+                - generic [ref=e117]:
+                  - checkbox "Measures" [ref=e118]
+                  - text: Measures
+          - generic [ref=e119]:
+            - generic [ref=e120]:
+              - checkbox "Power Tools" [ref=e121]
+              - text: Power Tools
+            - list [ref=e122]:
+              - group "Categories" [ref=e123]:
+                - generic [ref=e124]: Categories
+                - generic [ref=e126]:
+                  - checkbox "Grinder" [ref=e127]
+                  - text: Grinder
+                - generic [ref=e129]:
+                  - checkbox "Sander" [ref=e130]
+                  - text: Sander
+                - generic [ref=e132]:
+                  - checkbox "Saw" [ref=e133]
+                  - text: Saw
+                - generic [ref=e135]:
+                  - checkbox "Drill" [ref=e136]
+                  - text: Drill
+          - generic [ref=e137]:
+            - generic [ref=e138]:
+              - checkbox "Other" [ref=e139]
+              - text: Other
+            - list [ref=e140]:
+              - group "Categories" [ref=e141]:
+                - generic [ref=e142]: Categories
+                - generic [ref=e144]:
+                  - checkbox "Tool Belts" [ref=e145]
+                  - text: Tool Belts
+                - generic [ref=e147]:
+                  - checkbox "Storage Solutions" [ref=e148]
+                  - text: Storage Solutions
+                - generic [ref=e150]:
+                  - checkbox "Workbench" [ref=e151]
+                  - text: Workbench
+                - generic [ref=e153]:
+                  - checkbox "Safety Gear" [ref=e154]
+                  - text: Safety Gear
+                - generic [ref=e156]:
+                  - checkbox "Fasteners" [ref=e157]
+                  - text: Fasteners
+        - heading "By brand:" [level=4] [ref=e159]
+        - group "Brands" [ref=e160]:
+          - generic [ref=e161]: Brands
+          - generic [ref=e163]:
+            - checkbox "ForgeFlex Tools" [ref=e164]
+            - text: ForgeFlex Tools
+          - generic [ref=e166]:
+            - checkbox "MightyCraft Hardware" [ref=e167]
+            - text: MightyCraft Hardware
+      - generic [ref=e168]:
+        - generic [ref=e169]:
+          - link "Combination Pliers Combination Pliers $14.15" [ref=e170]:
+            - /url: /product/01K4NZSGXZMGASDVWW3ESK45PA
+            - img "Combination Pliers" [ref=e172]
+            - heading "Combination Pliers" [level=5] [ref=e174]
+            - generic [ref=e177]: $14.15
+          - link "Pliers Pliers $12.01" [ref=e178]:
+            - /url: /product/01K4NZSGY18DBJ3QTT9SNP9BXQ
+            - img "Pliers" [ref=e180]
+            - heading "Pliers" [level=5] [ref=e182]
+            - generic [ref=e185]: $12.01
+          - link "Bolt Cutters Bolt Cutters $48.41" [ref=e186]:
+            - /url: /product/01K4NZSGY2KKYYE62X0VCGHYB9
+            - img "Bolt Cutters" [ref=e188]
+            - heading "Bolt Cutters" [level=5] [ref=e190]
+            - generic [ref=e193]: $48.41
+          - link "Long Nose Pliers Long Nose Pliers Out of stock $14.24" [ref=e194]:
+            - /url: /product/01K4NZSGY3YXAQC4TG9PJKTPQ2
+            - img "Long Nose Pliers" [ref=e196]
+            - heading "Long Nose Pliers" [level=5] [ref=e198]
+            - generic [ref=e199]:
+              - generic [ref=e200]: Out of stock
+              - generic [ref=e202]: $14.24
+          - link "Slip Joint Pliers Slip Joint Pliers $9.17" [ref=e203]:
+            - /url: /product/01K4NZSGY4A0E87T0ZMTYK78D3
+            - img "Slip Joint Pliers" [ref=e205]
+            - heading "Slip Joint Pliers" [level=5] [ref=e207]
+            - generic [ref=e210]: $9.17
+          - link "Claw Hammer with Shock Reduction Grip Claw Hammer with Shock Reduction Grip $13.41" [ref=e211]:
+            - /url: /product/01K4NZSGY5HARM30MGGPRBZ1CB
+            - img "Claw Hammer with Shock Reduction Grip" [ref=e213]
+            - heading "Claw Hammer with Shock Reduction Grip" [level=5] [ref=e215]
+            - generic [ref=e218]: $13.41
+          - link "Hammer Hammer $12.58" [ref=e219]:
+            - /url: /product/01K4NZSGY6K1D6M80TE3Z2WPCF
+            - img "Hammer" [ref=e221]
+            - heading "Hammer" [level=5] [ref=e223]
+            - generic [ref=e226]: $12.58
+          - link "Claw Hammer Claw Hammer $11.48" [ref=e227]:
+            - /url: /product/01K4NZSGY74BYBWN8MZZN16ENR
+            - img "Claw Hammer" [ref=e229]
+            - heading "Claw Hammer" [level=5] [ref=e231]
+            - generic [ref=e234]: $11.48
+          - link "Thor Hammer Thor Hammer $11.14" [ref=e235]:
+            - /url: /product/01K4NZSGY838FZM43ZZG3B1WS4
+            - img "Thor Hammer" [ref=e237]
+            - heading "Thor Hammer" [level=5] [ref=e239]
+            - generic [ref=e242]: $11.14
+        - navigation [ref=e245]:
+          - list [ref=e246]:
+            - listitem [ref=e247]:
+              - button "Previous":
+                - generic: «
+            - listitem [ref=e248]:
+              - button "Page-1" [ref=e249] [cursor=pointer]: "1"
+            - listitem [ref=e250]:
+              - button "Page-2" [ref=e251] [cursor=pointer]: "2"
+            - listitem [ref=e252]:
+              - button "Page-3" [ref=e253] [cursor=pointer]: "3"
+            - listitem [ref=e254]:
+              - button "Page-4" [ref=e255] [cursor=pointer]: "4"
+            - listitem [ref=e256]:
+              - button "Page-5" [ref=e257] [cursor=pointer]: "5"
+            - listitem [ref=e258]:
+              - button "Next" [ref=e259] [cursor=pointer]:
+                - generic [ref=e260] [cursor=pointer]: »
+  - paragraph [ref=e263]:
+    - text: This is a DEMO application (
+    - link "GitHub repo" [ref=e264]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), used for software testing training purpose. |
+    - link "Support this project" [ref=e265]:
+      - /url: https://testwithroy.com/b/support
+    - text: "|"
+    - link "Privacy Policy" [ref=e266]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e267]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e268]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+```

@@ -1,0 +1,82 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "Practice Software Testing - Toolshop" [ref=e6]:
+        - /url: /
+        - img [ref=e7]
+      - generic [ref=e25]:
+        - menubar "Main menu" [ref=e26]:
+          - menuitem "Home" [ref=e27]:
+            - link "Home" [ref=e28]:
+              - /url: /
+          - menuitem "Categories" [ref=e29]:
+            - button "Categories" [ref=e30] [cursor=pointer]
+          - menuitem "Contact" [ref=e31]:
+            - link "Contact" [ref=e32]:
+              - /url: /contact
+          - menuitem "Sign in" [ref=e33]:
+            - link "Sign in" [ref=e34]:
+              - /url: /auth/login
+          - menuitem "cart" [ref=e35]:
+            - link "cart" [ref=e36]:
+              - /url: /checkout
+              - img [ref=e38]
+              - generic [ref=e40]: "1"
+        - button [ref=e42] [cursor=pointer]:
+          - img [ref=e44] [cursor=pointer]
+          - text: EN
+  - generic [ref=e48]:
+    - list [ref=e50]:
+      - listitem [ref=e51]:
+        - generic [ref=e52] [cursor=pointer]:
+          - generic [ref=e53] [cursor=pointer]: Cart
+          - generic [ref=e54] [cursor=pointer]: "1"
+      - listitem:
+        - generic:
+          - generic: Sign in
+          - generic: "2"
+      - listitem:
+        - generic:
+          - generic: Billing Address
+          - generic: "3"
+      - listitem:
+        - generic:
+          - generic: Payment
+          - generic: "4"
+    - generic [ref=e61]:
+      - heading "Login" [level=3] [ref=e62]
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]: Email address *
+          - textbox "Email address *" [ref=e66]
+        - generic [ref=e67]:
+          - generic [ref=e68]: Password *
+          - textbox "Password *" [ref=e69]
+        - button "Login" [ref=e71] [cursor=pointer]
+        - paragraph [ref=e73]:
+          - text: Not yet an account?
+          - link "Register your account" [ref=e74]:
+            - /url: /auth/register
+          - link "Forgot your Password?" [ref=e75]:
+            - /url: /auth/forgot-password
+  - paragraph [ref=e78]:
+    - text: This is a DEMO application (
+    - link "GitHub repo" [ref=e79]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), used for software testing training purpose. |
+    - link "Support this project" [ref=e80]:
+      - /url: https://testwithroy.com/b/support
+    - text: "|"
+    - link "Privacy Policy" [ref=e81]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e82]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e83]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+```

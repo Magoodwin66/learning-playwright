@@ -1,0 +1,97 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "Practice Software Testing - Toolshop" [ref=e6]:
+        - /url: /
+        - img [ref=e7]
+      - generic [ref=e25]:
+        - menubar "Main menu" [ref=e26]:
+          - menuitem "Home" [ref=e27]:
+            - link "Home" [ref=e28]:
+              - /url: /
+          - menuitem "Categories" [ref=e29]:
+            - button "Categories" [ref=e30] [cursor=pointer]
+          - menuitem "Contact" [ref=e31]:
+            - link "Contact" [ref=e32]:
+              - /url: /contact
+          - menuitem "Sign in" [ref=e33]:
+            - link "Sign in" [ref=e34]:
+              - /url: /auth/login
+          - menuitem "cart" [ref=e35]:
+            - link "cart" [ref=e36]:
+              - /url: /checkout
+              - img [ref=e38]
+              - generic [ref=e40]: "1"
+        - button [ref=e42] [cursor=pointer]:
+          - img [ref=e44] [cursor=pointer]
+          - text: EN
+  - generic [ref=e48]:
+    - list [ref=e50]:
+      - listitem:
+        - generic:
+          - generic: Cart
+          - generic: "1"
+      - listitem:
+        - generic:
+          - generic: Sign in
+          - generic: "2"
+      - listitem:
+        - generic:
+          - generic: Billing Address
+          - generic: "3"
+      - listitem:
+        - generic:
+          - generic: Payment
+          - generic: "4"
+    - generic [ref=e54]:
+      - table [ref=e55]:
+        - rowgroup [ref=e56]:
+          - row "Item Quantity Price Total" [ref=e57]:
+            - columnheader "Item" [ref=e58]
+            - columnheader "Quantity" [ref=e59]
+            - columnheader "Price" [ref=e60]
+            - columnheader "Total" [ref=e61]
+            - columnheader [ref=e62]
+        - rowgroup [ref=e63]:
+          - row "Claw Hammer with Shock Reduction Grip Quantity for Claw Hammer with Shock Reduction Grip $13.41 $13.41" [ref=e64]:
+            - cell "Claw Hammer with Shock Reduction Grip" [ref=e65]:
+              - generic [ref=e66]: Claw Hammer with Shock Reduction Grip
+            - cell "Quantity for Claw Hammer with Shock Reduction Grip" [ref=e67]:
+              - generic [ref=e68]: Quantity for Claw Hammer with Shock Reduction Grip
+              - spinbutton "Quantity for Claw Hammer with Shock Reduction Grip" [ref=e69]: "1"
+            - cell "$13.41" [ref=e70]:
+              - generic [ref=e71]: $13.41
+            - cell "$13.41" [ref=e72]:
+              - generic [ref=e73]: $13.41
+            - cell [ref=e74]:
+              - img [ref=e77] [cursor=pointer]
+        - rowgroup [ref=e79]:
+          - row "Total $13.41" [ref=e80]:
+            - cell [ref=e81]
+            - cell [ref=e82]
+            - cell "Total" [ref=e83]:
+              - strong [ref=e84]: Total
+            - cell "$13.41" [ref=e85]
+            - cell [ref=e86]
+      - button "Proceed to checkout" [ref=e88] [cursor=pointer]
+  - paragraph [ref=e91]:
+    - text: This is a DEMO application (
+    - link "GitHub repo" [ref=e92]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), used for software testing training purpose. |
+    - link "Support this project" [ref=e93]:
+      - /url: https://testwithroy.com/b/support
+    - text: "|"
+    - link "Privacy Policy" [ref=e94]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e95]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e96]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+```
